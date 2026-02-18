@@ -51,9 +51,8 @@
 * Click to add variable.
    - Variable name: `KV_NAMESPACE_ID`
    - KV Namespace: the Namespace ID (32-char hex) you copied above
-<img width="397" height="auto" alt="13  Build environment variable" src="https://github.com/user-attachments/assets/192548d3-e071-40ea-8712-214d6fd709b7" />
-
 * Click Save.
+<img width="397" height="auto" alt="13  Build environment variable" src="https://github.com/user-attachments/assets/192548d3-e071-40ea-8712-214d6fd709b7" />
 
 6. Redeploy
 * Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Deployments` -> `View Build`

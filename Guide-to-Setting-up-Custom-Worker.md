@@ -1,7 +1,7 @@
 1. Fork this repository to your own GitHub account.
 
 2. In Cloudflare, create a Workers KV namespace:
-   - Go to `Storage  & Databases` -> `Workers KV` -> `Create Instance`.
+* Go to `Storage  & Databases` -> `Workers KV` -> `Create Instance`.
 <img width="1362" height="auto" alt="1  Go to Workers   Pages -  KV -  Create Instance" src="https://github.com/user-attachments/assets/209861eb-e5fe-4bb7-bda0-c5f0a95554ab" />
 
 * Name: `managed-component-mixpanel-kv`.
@@ -18,8 +18,8 @@
 <img width="625" height="376" alt="6  Create the Worker - Select the Repo" src="https://github.com/user-attachments/assets/216ff370-cf4d-4a2e-ab8a-ab6dad36c023" />
 
 * Set up your application
-* Build command: `npm run build`
-* Deploy command:
+   - Build command: `npm run build`
+   - Deploy command:
 `KV_ID="${KV_NAMESPACE_ID:-$KV_NAMESPACE_ID_FALLBACK}"; test -n "$KV_ID" || { echo "Missing KV namespace ID"; exit 1; }; sed "s/__KV_NAMESPACE_ID__/$KV_ID/g" wrangler.custom-mc.template.toml > wrangler.custom-mc.toml && printf "y\nn\n" | npx managed-component-to-cloudflare-worker ./dist/index.js custom-mc-managed-component-mixpanel ./wrangler.custom-mc.toml`
 <img width="617" height="614" alt="7  Create the Worker - Set up your application" src="https://github.com/user-attachments/assets/62113d87-f8b1-46bc-a7e6-ea013d4c2b82" />
 
@@ -33,8 +33,8 @@
 <img width="800" height="808" alt="9  Binding - select kv" src="https://github.com/user-attachments/assets/c12d75a9-fa4e-4cf0-a8ec-e410561df907" />
 
 * Update the fields:
-* Variable name: `KV`
-* KV namespace: `managed-component-mixpanel-kv`
+   - Variable name: `KV`
+   - KV namespace: `managed-component-mixpanel-kv`
 <img width="700" height="419" alt="10  KV namespace" src="https://github.com/user-attachments/assets/e36610e2-c3a1-4ca2-a6e9-00994ab92cce" />
 
 * Binding will now be connected.
@@ -49,8 +49,8 @@
 <img width="934" height="578" alt="12  Add variable" src="https://github.com/user-attachments/assets/e2fc36b1-474b-47cd-928a-0b78efc22c61" />
 
 * Click to add variable.
-* Variable name: `KV_NAMESPACE_ID`
-* KV Namespace: the Namespace ID (32-char hex) you copied above
+   - Variable name: `KV_NAMESPACE_ID`
+   - KV Namespace: the Namespace ID (32-char hex) you copied above
 <img width="397" height="auto" alt="13  Build environment variable" src="https://github.com/user-attachments/assets/192548d3-e071-40ea-8712-214d6fd709b7" />
 
 * Click Save.

@@ -1,6 +1,6 @@
-1. Fork this repository to your own GitHub account.
+## 1. Fork this repository to your own GitHub account.
 
-2. In Cloudflare, create a Workers KV namespace:
+## 2. In Cloudflare, create a Workers KV namespace:
 * Go to `Storage  & Databases` -> `Workers KV` -> `Create Instance`.
 <img width="1362" height="auto" alt="1  Go to Workers   Pages -  KV -  Create Instance" src="https://github.com/user-attachments/assets/209861eb-e5fe-4bb7-bda0-c5f0a95554ab" />
 
@@ -10,7 +10,7 @@
 * Copy the generated Namespace ID (32-char hex) and save it.
 <img width="1380" height="auto" alt="3  Copy the generated Namespace ID" src="https://github.com/user-attachments/assets/a223e8c9-25db-4b6d-a753-1abb7d96b40a" />
 
-3. Create the Worker:
+## 3. Create the Worker:
 * Go to `Workers & Pages` -> `Create Application`.
 <img width="1367" height="auto" alt="4  Create the Worker" src="https://github.com/user-attachments/assets/694a1812-6fd4-4620-ac1e-bd60da6b4470" />
 
@@ -36,7 +36,7 @@
 
 * Deploy (it will not install the first time)
 
-4. Add Binding 
+## 4. Add Binding 
 * Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Bindings` -> `Add Binding`
 <img width="1390" height="auto" alt="8  Add binding" src="https://github.com/user-attachments/assets/a54aae84-d256-4e5a-b95d-43840b2e6d12" />
 
@@ -51,7 +51,7 @@
 * Binding will now be connected.
 <img width="1032" height="auto" alt="11  Connected Binding" src="https://github.com/user-attachments/assets/19a22987-9368-4278-9b11-5209ac18f175" />
 
-5. Redeploy
+## 5. Redeploy
 * Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Deployments` -> `View Build`
 <img width="1368" height="auto" alt="14  Redeploy" src="https://github.com/user-attachments/assets/d3be5525-23a8-4b29-ab04-5e41f6c1fceb" />
 

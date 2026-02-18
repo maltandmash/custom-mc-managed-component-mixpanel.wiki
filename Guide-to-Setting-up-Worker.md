@@ -2,7 +2,7 @@
 1. Fork this repository to your own GitHub account.
 2. In Cloudflare, create a Workers KV namespace:
 * Go to `Storage  & Databases` -> `Workers KV` -> `Create Instance`.
-<img width="1362" height="103" alt="1  Go to Workers   Pages -  KV -  Create Instance" src="https://github.com/user-attachments/assets/209861eb-e5fe-4bb7-bda0-c5f0a95554ab" />
+> <img width="1362" height="103" alt="1  Go to Workers   Pages -  KV -  Create Instance" src="https://github.com/user-attachments/assets/209861eb-e5fe-4bb7-bda0-c5f0a95554ab" />
 
 * Name: `managed-component-mixpanel-kv`.
 <img width="710" height="350" alt="2  Name managed-component-mixpanel-kv" src="https://github.com/user-attachments/assets/f4e50113-1e8f-4f43-956a-66e51bc38ca7" />

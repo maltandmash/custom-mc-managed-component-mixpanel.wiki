@@ -12,7 +12,7 @@
 * Go to `Workers & Pages` -> `Create Application`.
 <img width="1367" height="120" alt="4  Create the Worker" src="https://github.com/user-attachments/assets/694a1812-6fd4-4620-ac1e-bd60da6b4470" />
 
-* Continue with GitHub
+* Click continue with GitHub
 <img width="614" height="425" alt="5  Create the Worker - GitHub" src="https://github.com/user-attachments/assets/1250c352-7cc2-4143-ab58-5f15cd29bc24" />
 
 * Connect your GitHub account, then select the forked repo in your account
@@ -56,6 +56,3 @@
 * Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Deployments` -> View Build
 * Click `Retry build`
 * Build should now deploy successfully
-
-
-# Zaraz Setup

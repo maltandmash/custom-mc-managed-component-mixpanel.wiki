@@ -7,6 +7,9 @@
 * Name: `managed-component-mixpanel-kv`.
 <img width="710" height="350" alt="2  Name managed-component-mixpanel-kv" src="https://github.com/user-attachments/assets/f4e50113-1e8f-4f43-956a-66e51bc38ca7" />
 
+* Copy the generated Namespace ID (32-char hex) and save it.
+<img width="1380" height="auto" alt="3  Copy the generated Namespace ID" src="https://github.com/user-attachments/assets/a223e8c9-25db-4b6d-a753-1abb7d96b40a" />
+
 3. Create the Worker:
 * Go to `Workers & Pages` -> `Create Application`.
 <img width="1367" height="auto" alt="4  Create the Worker" src="https://github.com/user-attachments/assets/694a1812-6fd4-4620-ac1e-bd60da6b4470" />
@@ -20,8 +23,16 @@
 * Set up your application
    - Build command: `npm run build`
    - Deploy command:
+
 `KV_ID="${KV_NAMESPACE_ID:-$KV_NAMESPACE_ID_FALLBACK}"; test -n "$KV_ID" || { echo "Missing KV namespace ID"; exit 1; }; sed "s/__KV_NAMESPACE_ID__/$KV_ID/g" wrangler.custom-mc.template.toml > wrangler.custom-mc.toml && printf "y\nn\n" | npx managed-component-to-cloudflare-worker ./dist/index.js custom-mc-managed-component-mixpanel ./wrangler.custom-mc.toml`
-<img width="617" height="614" alt="7  Create the Worker - Set up your application" src="https://github.com/user-attachments/assets/62113d87-f8b1-46bc-a7e6-ea013d4c2b82" />
+
+<img width="617" height="auto" alt="7  Create the Worker - Set up your application" src="https://github.com/user-attachments/assets/62113d87-f8b1-46bc-a7e6-ea013d4c2b82" />
+
+   - In Advanced settings add the variable
+     - Variable name: `KV_NAMESPACE_ID`
+     - KV Namespace: the Namespace ID (32-char hex) you copied above
+
+<img width="596" height="auto" alt="Screenshot 2026-02-18 at 12 04 07" src="https://github.com/user-attachments/assets/2aea37c3-ce96-4c29-9b70-57808a3f3c54" />
 
 * Deploy (it will not install the first time)
 
@@ -40,21 +51,7 @@
 * Binding will now be connected.
 <img width="1032" height="auto" alt="11  Connected Binding" src="https://github.com/user-attachments/assets/19a22987-9368-4278-9b11-5209ac18f175" />
 
-5. Setup Variable for KV Namespace
-* Go to `Storage  & Databases` -> `Workers KV` > `managed-component-mixpanel-kv`
-* Copy the generated Namespace ID (32-char hex).
-<img width="1380" height="auto" alt="3  Copy the generated Namespace ID" src="https://github.com/user-attachments/assets/a223e8c9-25db-4b6d-a753-1abb7d96b40a" />
-
-* Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Settings` -> `Build` -> `Variables and secrets`
-<img width="934" height="578" alt="12  Add variable" src="https://github.com/user-attachments/assets/e2fc36b1-474b-47cd-928a-0b78efc22c61" />
-
-* Click to add variable.
-   - Variable name: `KV_NAMESPACE_ID`
-   - KV Namespace: the Namespace ID (32-char hex) you copied above
-* Click Save.
-<img width="397" height="auto" alt="13  Build environment variable" src="https://github.com/user-attachments/assets/192548d3-e071-40ea-8712-214d6fd709b7" />
-
-6. Redeploy
+5. Redeploy
 * Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Deployments` -> `View Build`
 <img width="1368" height="auto" alt="14  Redeploy" src="https://github.com/user-attachments/assets/d3be5525-23a8-4b29-ab04-5e41f6c1fceb" />
 

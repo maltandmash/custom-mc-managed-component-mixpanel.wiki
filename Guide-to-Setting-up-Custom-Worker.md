@@ -34,28 +34,4 @@
 
 <img width="596" height="auto" alt="Screenshot 2026-02-18 at 12 04 07" src="https://github.com/user-attachments/assets/2aea37c3-ce96-4c29-9b70-57808a3f3c54" />
 
-* Deploy (it will not install the first time)
-
-## 4. Add Binding 
-* Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Bindings` -> `Add Binding`
-<img width="1390" height="auto" alt="8  Add binding" src="https://github.com/user-attachments/assets/a54aae84-d256-4e5a-b95d-43840b2e6d12" />
-
-* Select KV namespace and click `Add Binding`
-<img width="800" height="808" alt="9  Binding - select kv" src="https://github.com/user-attachments/assets/c12d75a9-fa4e-4cf0-a8ec-e410561df907" />
-
-* Update the fields:
-   - Variable name: `KV`
-   - KV namespace: `managed-component-mixpanel-kv`
-<img width="700" height="419" alt="10  KV namespace" src="https://github.com/user-attachments/assets/e36610e2-c3a1-4ca2-a6e9-00994ab92cce" />
-
-* Binding will now be connected.
-<img width="1032" height="auto" alt="11  Connected Binding" src="https://github.com/user-attachments/assets/19a22987-9368-4278-9b11-5209ac18f175" />
-
-## 5. Redeploy
-* Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Deployments` -> `View Build`
-<img width="1368" height="auto" alt="14  Redeploy" src="https://github.com/user-attachments/assets/d3be5525-23a8-4b29-ab04-5e41f6c1fceb" />
-
-* Click `Retry build`
-<img width="1375" height="auto" alt="15  Redeploy" src="https://github.com/user-attachments/assets/9b28b9bb-877b-463b-8107-541a9563272f" />
-
-* Build should now deploy successfully
+* Deploy

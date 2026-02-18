@@ -3,13 +3,17 @@
 2. In Cloudflare, create a Workers KV namespace:
 * Go to `Storage  & Databases` -> `Workers KV` -> `Create Instance`.
 <img width="1362" height="103" alt="1  Go to Workers   Pages -  KV -  Create Instance" src="https://github.com/user-attachments/assets/209861eb-e5fe-4bb7-bda0-c5f0a95554ab" />
+
 * Name: `managed-component-mixpanel-kv`.
 <img width="710" height="350" alt="2  Name managed-component-mixpanel-kv" src="https://github.com/user-attachments/assets/f4e50113-1e8f-4f43-956a-66e51bc38ca7" />
+
 3. Create the Worker:
 * Go to `Workers & Pages` -> `Create Application`.
 <img width="1367" height="120" alt="4  Create the Worker" src="https://github.com/user-attachments/assets/694a1812-6fd4-4620-ac1e-bd60da6b4470" />
+
 * Continue with GitHub
 <img width="614" height="425" alt="5  Create the Worker - GitHub" src="https://github.com/user-attachments/assets/1250c352-7cc2-4143-ab58-5f15cd29bc24" />
+
 * Connect your GitHub account, then select the forked repo in your account
 <img width="625" height="376" alt="6  Create the Worker - Select the Repo" src="https://github.com/user-attachments/assets/216ff370-cf4d-4a2e-ab8a-ab6dad36c023" />
 * Set up your application

@@ -12,7 +12,7 @@
 <img width="614" height="425" alt="5  Create the Worker - GitHub" src="https://github.com/user-attachments/assets/1250c352-7cc2-4143-ab58-5f15cd29bc24" />
 * Connect your GitHub account, then select the forked repo in your account
 <img width="625" height="376" alt="6  Create the Worker - Select the Repo" src="https://github.com/user-attachments/assets/216ff370-cf4d-4a2e-ab8a-ab6dad36c023" />
-> * Set up your application
+* Set up your application
 > > * Build command: `npm run build`
 > > * Deploy command:
      `KV_ID="${KV_NAMESPACE_ID:-$KV_NAMESPACE_ID_FALLBACK}"; test -n "$KV_ID" || { echo "Missing KV namespace ID"; exit 1; }; sed "s/__KV_NAMESPACE_ID__/$KV_ID/g" wrangler.custom-mc.template.toml > wrangler.custom-mc.toml && printf "y\nn\n" | npx managed-component-to-cloudflare-worker ./dist/index.js custom-mc-managed-component-mixpanel ./wrangler.custom-mc.toml`
@@ -23,20 +23,25 @@
 * Select KV namespace and click add binding
 <img width="800" height="808" alt="9  Binding - select kv" src="https://github.com/user-attachments/assets/c12d75a9-fa4e-4cf0-a8ec-e410561df907" />
 * Update the fields:
-> > * Variable name: KV
-> > * KV namespace: managed-component-mixpanel-kv
+* Variable name: KV
+* KV namespace: managed-component-mixpanel-kv
 <img width="700" height="419" alt="10  KV namespace" src="https://github.com/user-attachments/assets/e36610e2-c3a1-4ca2-a6e9-00994ab92cce" />
-> * Binding will 
+* Binding will now be connected.
 <img width="1032" height="687" alt="11  Connected Binding" src="https://github.com/user-attachments/assets/19a22987-9368-4278-9b11-5209ac18f175" />
-now be connected.
 5. Setup Variable for KV Namespace
-> * Go to `Storage  & Databases` -> `Workers KV` > `managed-component-mixpanel-kv`
-> * Copy the generated Namespace ID (32-char hex).
+* Go to `Storage  & Databases` -> `Workers KV` > `managed-component-mixpanel-kv`
+* Copy the generated Namespace ID (32-char hex).
 <img width="1380" height="281" alt="3  Copy the generated Namespace ID" src="https://github.com/user-attachments/assets/a223e8c9-25db-4b6d-a753-1abb7d96b40a" />
-> * Go to `Workers & Pages` -> `Create Application` -> `custom-mc-managed-component-mixpanel` -> Settings -> Build -> Variables and secrets
-> * Click to add variable.
-> > * Variable name: 
-> > * 
+* Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Settings` -> `Build` -> `Variables and secrets`
+* Click to add variable.
+* Variable name: `KV_NAMESPACE_ID`
+* KV Namespace: the Namespace ID (32-char hex) you copied above
 <img width="397" height="400" alt="13  Build environment variable" src="https://github.com/user-attachments/assets/192548d3-e071-40ea-8712-214d6fd709b7" />
+* Click Save.
+6. Redeploy
+* Go to `Workers & Pages` -> `custom-mc-managed-component-mixpanel` -> `Deployments` -> View Build
+* Click `Retry build`
+* Build should now deploy successfully
+
 
 # Zaraz Setup

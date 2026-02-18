@@ -1,4 +1,5 @@
 ## 1. Fork this repository to your own GitHub account.
+You will be using the Cloudlfare GitHub integration so need to have this repo in your own account.
 
 ## 2. In Cloudflare, create a Workers KV namespace:
 * Go to `Storage  & Databases` -> `Workers KV` -> `Create Instance`.

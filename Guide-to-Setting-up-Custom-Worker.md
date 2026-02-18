@@ -1,4 +1,3 @@
-# Cloudflare Worker Setup
 1. Fork this repository to your own GitHub account.
 
 2. In Cloudflare, create a Workers KV namespace:

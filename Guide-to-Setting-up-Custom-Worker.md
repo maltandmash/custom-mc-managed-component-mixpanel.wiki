@@ -25,7 +25,7 @@ You will be using the Cloudlfare GitHub integration so need to have this repo in
    - Build command: `npm run build`
    - Deploy command:
 
-`KV_ID="${KV_NAMESPACE_ID:-$KV_NAMESPACE_ID_FALLBACK}"; test -n "$KV_ID" || { echo "Missing KV namespace ID"; exit 1; }; sed "s/__KV_NAMESPACE_ID__/$KV_ID/g" wrangler.custom-mc.template.toml > wrangler.custom-mc.toml && printf "y\nn\n" | npx managed-component-to-cloudflare-worker ./dist/index.js custom-mc-managed-component-mixpanel ./wrangler.custom-mc.toml`
+`KV_ID="${KV_NAMESPACE_ID:-$KV_NAMESPACE_ID_FALLBACK}"; test -n "$KV_ID" || { echo "Missing KV namespace ID"; exit 1; }; sed "s/__KV_NAMESPACE_ID__/$KV_ID/g" wrangler.custom-mc.template.toml > wrangler.custom-mc.toml && printf "y\nn\n" | NPM_CONFIG_CACHE=/tmp/.npm npx --yes managed-component-to-cloudflare-worker ./dist/index.js custom-mc-managed-component-mixpanel ./wrangler.custom-mc.toml`
 
 <img width="617" height="auto" alt="7  Create the Worker - Set up your application" src="https://github.com/user-attachments/assets/62113d87-f8b1-46bc-a7e6-ea013d4c2b82" />
 
